@@ -20,7 +20,7 @@
 - English-to-Hangul auto conversion; choose the start mode (English / Hangul / last used)
 - Auto-commit on focus change, per-key delete
 - Word candidates and autocomplete, user dictionary that learns
-- Manager window (`hangleiyagi-manager`) for every setting
+- Manager window for every setting — type `hangleiyagi` in a terminal to open it
 - D-Bus signal so other apps can show the current input mode
 
 ## Download
@@ -36,7 +36,7 @@
 | Any other Linux | `.zip` |
 
 ```bash
-sudo apt install ./hanguliyagi_*_amd64.deb   # Ubuntu / Debian
+sudo apt install ./hangleiyagi_*_amd64.deb   # Ubuntu / Debian
 ```
 
 After installing, choose **HangleIyagi** under **Settings → System → Region & Language → Keyboard input method** and log in again.
